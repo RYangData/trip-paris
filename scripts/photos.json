@@ -1,0 +1,142 @@
+{
+  "eiffel": {
+    "title": "Eiffel Tower",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Tour_eiffel_at_sunrise_from_the_trocadero.jpg/1280px-Tour_eiffel_at_sunrise_from_the_trocadero.jpg",
+    "extract": "The Eiffel Tower is a lattice tower on the Champ de Mars in Paris, France. It is named after the engineer Gustave Eiffel, whose company designed and built the tower from 1887 to 1889."
+  },
+  "louvre": {
+    "title": "Louvre",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/1280px-Louvre_Museum_Wikimedia_Commons.jpg",
+    "extract": "The Louvre is a national art museum in Paris, France. It is located on the Right Bank of the Seine in the city's 1st arrondissement (district) and home to some of the most canonical works of Western art, including the Mona Lisa, Venus de Milo, and Winged Victory. The museum is housed in the Louvre Palace, originally built in the late 12th to 13th century under Philip II. Remnants of the Medieval Louvre fortress are visible in the basement of the museum. Due to urban expansion, the fortress eventually lost its defensive function, and in 1546 Francis I converted it into the primary residence of the French kings."
+  },
+  "notredame": {
+    "title": "Notre-Dame de Paris",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/1280px-Notre-Dame_de_Paris%2C_4_October_2017.jpg",
+    "extract": "Notre-Dame de Paris, often referred to simply as Notre-Dame, is a medieval Catholic cathedral on the Île de la Cité, in the 4th arrondissement of Paris, France. It is the cathedral church of the Roman Catholic Archdiocese of Paris."
+  },
+  "sacrecoeur": {
+    "title": "Sacré-Cœur, Paris",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Le_sacre_coeur.jpg/1280px-Le_sacre_coeur.jpg",
+    "extract": "The Basilica of the Sacred Heart of Montmartre, commonly known as Sacré-Cœur Basilica or simply Sacré-Cœur, is a Catholic church and minor basilica in Paris dedicated to the Sacred Heart of Jesus."
+  },
+  "orsay": {
+    "title": "Musée d'Orsay",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Mus%C3%A9e_d%27Orsay_in_July_2022.jpg/1280px-Mus%C3%A9e_d%27Orsay_in_July_2022.jpg",
+    "extract": "The Musée d'Orsay is a museum in Paris, France, on the Left Bank of the Seine. It is housed in the former Gare d'Orsay, a Beaux-Arts railway station built from 1898 to 1900. The museum holds mainly French art dating from 1848 to 1914, including paintings, sculptures, furniture, and photography. It houses the largest collection of Impressionist and post-Impressionist masterpieces in the world, by painters including Berthe Morisot, Claude Monet, Édouard Manet, Degas, Renoir, Cézanne, Seurat, Sisley, Gauguin, and van Gogh. Many of these works were held at the Galerie nationale du Jeu de Paume prior to the museum's opening in 1986. It is one of the largest art museums in Europe."
+  },
+  "arc": {
+    "title": "Arc de Triomphe",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Arc_de_Triomphe%2C_Paris_21_October_2010.jpg/1280px-Arc_de_Triomphe%2C_Paris_21_October_2010.jpg",
+    "extract": "The Arc de Triomphe de l'Étoile, often simply called the Arc de Triomphe, is one of the most famous monuments in Paris, France. It is located at the western end of the Champs-Élysées, at the centre of the Place Charles de Gaulle—formerly known as the Place de l'Étoile—named for the star-shaped configuration formed by the convergence of twelve radiating avenues. The monument is situated at the intersection of three arrondissements: the 16th, the 17th, and the 8th. Commissioned to honor those who fought and died for France during the French Revolutionary and Napoleonic Wars, the Arc bears the names of French victories and generals engraved on its inner and outer surfaces. Beneath its vault lies the Tomb of the Unknown Soldier from World War I, marked by an eternal flame commemorating unidentified fallen soldiers."
+  },
+  "pontalexandre": {
+    "title": "Pont Alexandre III",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Pont_Alexandre_III_depuis_pont_de_la_Concorde_Paris.jpg/1280px-Pont_Alexandre_III_depuis_pont_de_la_Concorde_Paris.jpg",
+    "extract": "The Pont Alexandre III is a deck arch bridge that spans the Seine in Paris. It connects the Champs-Élysées quarter with those of the Invalides and Eiffel Tower. The bridge is widely regarded as the most ornate, extravagant bridge in the city. It has been classified as a French monument historique since 1975."
+  },
+  "saintechapelle": {
+    "title": "Sainte-Chapelle",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sainte_Chapelle_-_Upper_level_1.jpg/1280px-Sainte_Chapelle_-_Upper_level_1.jpg",
+    "extract": "The Sainte-Chapelle is a royal chapel in the Gothic style, within the medieval Palais de la Cité, the residence of the Kings of France until the 14th century, on the Île de la Cité in the River Seine in Paris, France."
+  },
+  "luxembourg": {
+    "title": "Jardin du Luxembourg",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/LuxembourgMontparnasse.JPG/1280px-LuxembourgMontparnasse.JPG",
+    "extract": "The Jardin du Luxembourg, known in English as the Luxembourg Garden, colloquially referred to as the Jardin du Sénat, is located in the 6th arrondissement of Paris, France. The creation of the garden began in 1612 when Marie de' Medici, the widow of King Henry IV, constructed the Luxembourg Palace as her new residence. The garden today is owned by the French Senate, which meets in the palace. It covers 23 hectares and is known for its lawns, tree-lined promenades, tennis courts, flowerbeds, model sailboats on its octagonal Grand Bassin, as well as the picturesque Medici Fountain, built in 1620. The name Luxembourg comes from the Latin Mons Lucotitius, the name of the hill where the garden is located, and locally the garden is informally called \"le Luco\"."
+  },
+  "opera": {
+    "title": "Palais Garnier",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Paris_Opera_full_frontal_architecture%2C_May_2009.jpg/1280px-Paris_Opera_full_frontal_architecture%2C_May_2009.jpg",
+    "extract": "The Palais Garnier, also known as Opéra Garnier, is a historic 1,979-seat opera house at the Place de l'Opéra in the 9th arrondissement of Paris, France. It was built for the Paris Opera from 1861 to 1875 at the behest of Emperor Napoleon III. Initially referred to as le nouvel Opéra de Paris, it soon became known as the Palais Garnier, \"in acknowledgment of its extraordinary opulence\" and the architect Charles Garnier's plans and designs, which are representative of the Napoleon III style. It was the primary theatre of the Paris Opera and its associated Paris Opera Ballet until 1989, when a new opera house, the Opéra Bastille, opened at the Place de la Bastille. The company now uses the Palais Garnier mainly for ballet. The theatre has been a monument historique of France since 1923."
+  },
+  "canalstmartin": {
+    "title": "Canal Saint-Martin",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Canal_Saint-Martin.jpg/1280px-Canal_Saint-Martin.jpg",
+    "extract": "The Canal Saint-Martin is a 4.6 km long canal in Paris, connecting the Canal de l'Ourcq to the river Seine. Nearly half its length, between the Rue du Faubourg du Temple and the Place de la Bastille, was covered in the mid-19th century to create wide boulevards and public spaces on the surface. The canal is drained and cleaned every 10–15 years, and it is always a source of fascination for Parisians to discover curiosities and even some treasures among the hundreds of tons of discarded objects. It was opened to swimmers as a public health measure during the historic climate change-driven 2026 European heatwaves; one man was found unresponsive in an unsupervised area."
+  },
+  "champs": {
+    "title": "Champs-Élysées",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Avenue_des_Champs-%C3%89lys%C3%A9es_July_24%2C_2009_N1.jpg/1280px-Avenue_des_Champs-%C3%89lys%C3%A9es_July_24%2C_2009_N1.jpg",
+    "extract": "The Avenue des Champs-Élysées, usually shortened to the Champs-Élysées, is an avenue in the 8th arrondissement of Paris, France. The avenue is 1.9 kilometres (1.2 mi) long and 70 metres (230 ft) wide, running between the Place de la Concorde in the east and the Place Charles de Gaulle in the west, where the Arc de Triomphe is located. It is known for its theatres, cafés, and luxury shops; as the finish of the Tour de France cycling race; and for its annual Bastille Day military parade."
+  },
+  "placevosges": {
+    "title": "Place des Vosges",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Place_des_Vosges_vue_a%C3%A9rienne.png/1280px-Place_des_Vosges_vue_a%C3%A9rienne.png",
+    "extract": "The Place des Vosges, originally the Place Royale, is the oldest planned square in Paris, just before the Place Dauphine. It is located in the Marais district, and it straddles the dividing-line between the 3rd and 4th arrondissements. It is an enclosed square, accessible via a main street on one of its four sides and two streets running beneath pavilions. It was a fashionable and expensive square to live in during the 17th and 18th centuries, and one of the main reasons for the chic nature of the Marais among the Parisian nobility. Along with the Place des Victoires, the Place Dauphine, the Place Vendôme and the Place de la Concorde, it is one of the five royal squares in Paris."
+  },
+  "versailles": {
+    "title": "Palace of Versailles",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_081_%28cropped%29.jpg/1280px-Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_081_%28cropped%29.jpg",
+    "extract": "The Palace of Versailles is a château and historic monument in Versailles in the Yvelines department of France, southwest of Paris. It served as the principal residence of the French kings Louis XIV, Louis XV, and Louis XVI."
+  },
+  "marais": {
+    "title": "Le Marais",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Paris_Hotel_de_Sens_dsc04028.jpg/1280px-Paris_Hotel_de_Sens_dsc04028.jpg",
+    "extract": "The Marais is a historic district in Paris, France. It spreads across parts of the 3rd and 4th arrondissements on the Rive Droite, or Right Bank, of the Seine. Having once been an aristocratic district, it is home to many buildings of historic and architectural importance. It lost its status as a fashionable district in the late 18th century, with only minor nobles calling the area home. After the French Revolution, the district fell into disrepair and was abandoned by nobility. After a long period of decay, the district has undergone transformation in recent years and is now once again amongst the more fashionable areas of Paris, known for its art galleries, upscale restaurants and museums."
+  },
+  "latin": {
+    "title": "Latin Quarter, Paris",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/P1300734_Paris_V_place_de_la_Sorbonne_rwk.jpg/1280px-P1300734_Paris_V_place_de_la_Sorbonne_rwk.jpg",
+    "extract": "The Latin Quarter of Paris is a district in Paris on the left bank of the Seine, around the Sorbonne. Located in the city's 5th and the 6th arrondissements, it is known for its concentration of universities."
+  },
+  "tuileries": {
+    "title": "Tuileries Garden",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Crowd_in_the_Jardin_des_Tuileries%2C_Paris_July_2014.jpg/1280px-Crowd_in_the_Jardin_des_Tuileries%2C_Paris_July_2014.jpg",
+    "extract": "The Tuileries Garden is a public garden between the Louvre and the Place de la Concorde in the 1st arrondissement of Paris, France. Created by Catherine de' Medici as the garden of the Tuileries Palace in 1564, it was opened to the public in 1667 and became a public park after the French Revolution. Since the 19th century, it has been a place for Parisians to celebrate, meet, stroll and relax. Covering an area of 25.5 hectares, it is one of the most iconic parks in Paris. During the 2024 Summer Olympics and Paralympics, it was the site of the Olympic and Paralympic cauldron."
+  },
+  "montmartre": {
+    "title": "Montmartre",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/A_singer_performing_at_the_stairs_of_the_Sacr%C3%A9_Coeur%2C_Paris.jpg/1280px-A_singer_performing_at_the_stairs_of_the_Sacr%C3%A9_Coeur%2C_Paris.jpg",
+    "extract": "Montmartre is a large hill in Paris's northern 18th arrondissement. It is 130 m (430 ft) high and gives its name to the surrounding district, part of the Right Bank. Montmartre is primarily known for its artistic history, for the white-domed Basilica of the Sacré-Cœur on its summit, and as a nightclub district."
+  },
+  "seine": {
+    "title": "Seine",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Sunset_at_Pont_Neuf_%2822284907379%29.jpg/1280px-Sunset_at_Pont_Neuf_%2822284907379%29.jpg",
+    "extract": "The Seine is a 777-kilometre-long (483 mi) river in northern France. Its drainage basin is in the Paris Basin covering most of northern France. It rises at Source-Seine, 30 kilometres (19 mi) northwest of Dijon in northeastern France in the Langres plateau, flowing through Paris and into the English Channel at Le Havre. It is navigable by ocean-going vessels as far as Rouen, 120 kilometres (75 mi) from the sea. Over 60 percent of its length, as far as Burgundy, is negotiable by large barges and most tour boats, and nearly its whole length is available for recreational boating; excursion boats offer sightseeing tours of the river banks in the capital city, Paris."
+  },
+  "pantheon": {
+    "title": "Panthéon",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Pantheon_of_Paris_007.JPG/1280px-Pantheon_of_Paris_007.JPG",
+    "extract": "The Panthéon is a monument in the 5th arrondissement of Paris, France. It stands in the Latin Quarter, on the Montagne Sainte-Geneviève, in the centre of the Place du Panthéon, which was named after it. The edifice was built between 1758 and 1790, from designs by Jacques-Germain Soufflot, at the behest of King Louis XV; the king intended it as a church dedicated to Saint Genevieve, Paris's patron saint, whose relics were to be housed in the church. Neither Soufflot nor Louis XV lived to see the church completed."
+  },
+  "belleville": {
+    "title": "Belleville, Paris",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Vue_de_Notre-Dame-de-la-Croix_M%C3%A9nilmontant_depuis_le_2%C3%A8me_%C3%A9tage_de_22_Rue_Piat%2C_Belleville.JPG/1280px-Vue_de_Notre-Dame-de-la-Croix_M%C3%A9nilmontant_depuis_le_2%C3%A8me_%C3%A9tage_de_22_Rue_Piat%2C_Belleville.JPG",
+    "extract": "Belleville is a neighbourhood of Paris, France, parts of which lie in four different arrondissements. The major portion of Belleville straddles the borderline between the 20th arrondissement and the 19th along its main street, the Rue de Belleville. The remainder lies in the 10th and 11th arrondissements."
+  },
+  "butteauxcailles": {
+    "title": "Butte-aux-Cailles",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/P1010326_Paris_XIII_Butte-aux-Cailles_Carrefour_rues_de_la_BaC_et_des_5_diamants_reductwk.JPG/1280px-P1010326_Paris_XIII_Butte-aux-Cailles_Carrefour_rues_de_la_BaC_et_des_5_diamants_reductwk.JPG",
+    "extract": "The Butte-aux-Cailles (French pronunciation: [byt o kaj] is a hilltop neighbourhood of Paris, France, located in Paris' south-eastern 13th arrondissement. The name of the hill could be translated as \"quail hill\", but it actually originates from its former landowner Pierre Caille, who bought a vineyard here in 1543. The Bièvre river, which once made this area important for the tannery and tissue trades, was covered over in 1860. Its route can be traced by following a series of bronze plaques embedded in the area's pavements."
+  },
+  "canalourcq": {
+    "title": "Bassin de la Villette",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Bassin_villette.jpg/1280px-Bassin_villette.jpg",
+    "extract": "The Bassin de la Villette is the largest artificial lake in Paris. It was filled with water on 2 December 1808. Located in the 19th arrondissement of the capital, it links the Canal de l'Ourcq to the Canal Saint-Martin, and it represents one of the elements of the Réseau des Canaux Parisiens, a public-works authority operated by the city. The other components of the network are the Canal de l'Ourcq, the Canal Saint-Denis, the Canal Saint-Martin, and the Bassin de l'Arsenal. Together, these canals and basins extend roughly 130 kilometres (81 mi)."
+  },
+  "bastille": {
+    "title": "Place de la Bastille",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Place_de_la_Bastille%2C_avril_2021.jpg/1280px-Place_de_la_Bastille%2C_avril_2021.jpg",
+    "extract": "The Place de la Bastille is a square in Paris where the Bastille Prison once stood, until the storming of the Bastille and its subsequent physical destruction between 14 July 1789 and 14 July 1790 during the French Revolution. No vestige of the prison remains."
+  },
+  "batignolles": {
+    "title": "Batignolles",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Square_des_Batignolles_20060815_05.jpg/1280px-Square_des_Batignolles_20060815_05.jpg",
+    "extract": "Batignolles is a neighbourhood of Paris, part of its 17th arrondissement. The neighbourhood is bounded on the south by the Boulevard des Batignolles, on the east by the Avenue de Clichy, on the north by Rue Cardinet and on the west by the Rue de Rome."
+  },
+  "butteschaumont": {
+    "title": "Parc des Buttes-Chaumont",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Passerelle_suspendue%2C_Buttes_Chaumont%2C_Paris_14_April_2014.jpg/1280px-Passerelle_suspendue%2C_Buttes_Chaumont%2C_Paris_14_April_2014.jpg",
+    "extract": "The Parc des Buttes Chaumont is a public park situated in northeastern Paris, France, in the 19th arrondissement. Occupying 24.7 hectares, it is the fifth-largest park in Paris, after the Bois de Vincennes, Bois de Boulogne, Parc de la Villette and Tuileries Garden."
+  },
+  "orangerie": {
+    "title": "Musée de l'Orangerie",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Mus%C3%A9e_de_l%E2%80%99Orangerie_exterior.JPG/1280px-Mus%C3%A9e_de_l%E2%80%99Orangerie_exterior.JPG",
+    "extract": "The Musée de l'Orangerie is an art gallery of Impressionist and post-Impressionist paintings in the west corner of the Tuileries Garden, best known for Claude Monet's eight large Water Lilies (Nymphéas) murals displayed in two oval rooms."
+  },
+  "quartierasiatique": {
+    "title": "Quartier Asiatique (13th)",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Avenue_de_Choisy%2C_Paris_30_October_2016.jpg/1280px-Avenue_de_Choisy%2C_Paris_30_October_2016.jpg",
+    "extract": "The Quartier Asiatique (Asian Quarter) in the south of the 13th arrondissement is the largest Chinatown and Southeast Asian district in Paris, home to the city's best Vietnamese, Cambodian, Laotian and Chinese cooking."
+  }
+}

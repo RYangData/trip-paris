@@ -1,0 +1,426 @@
+@import "tailwindcss";
+
+/* "Les Toits": limestone paper, bordeaux ink, zinc-roof grey. See DESIGN.md. */
+@theme inline {
+  --color-paper: #f4f1ec;
+  --color-paper-deep: #ebe6de;
+  --color-card: #fffdfa;
+  --color-line: #ddd5ca;
+  --color-ink: #2a2528;
+  --color-ink-soft: #554c50;
+  --color-wine: #6d2236;
+  --color-wine-deep: #521827;
+  --color-roof: #3a545e;
+  --color-roof-soft: #dde4e6;
+  --color-brass: #6a4c1c;
+
+  --font-display: var(--font-bodoni), "Bodoni 72", Didot, Georgia, serif;
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --nav-h: 64px;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-synthesis: none;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-roof);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  button,
+  a {
+    touch-action: manipulation;
+  }
+  button {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  /* ── The type scale: seven styles, nothing else ── */
+  .t-display {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(2.75rem, 8.5vw, 6.25rem);
+    line-height: 0.98;
+    letter-spacing: -0.02em;
+  }
+  .t-h1 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(2rem, 4.4vw, 3.25rem);
+    line-height: 1.05;
+    letter-spacing: -0.015em;
+  }
+  .t-h2 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+  .t-h3 {
+    font-weight: 600;
+    font-size: 1.0625rem;
+    line-height: 1.35;
+  }
+  .t-body {
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  .t-caption {
+    font-weight: 500;
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+  .t-label {
+    font-weight: 600;
+    font-size: 0.75rem;
+    line-height: 1.3;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  /* ── The one card ── */
+  .card {
+    background: var(--color-card);
+    border: 1px solid var(--color-line);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .card-pad {
+    padding: 20px;
+  }
+
+  /* Map and embed frames share the card's radius and border */
+  .frame {
+    border: 1px solid var(--color-line);
+    border-radius: 16px;
+    overflow: hidden;
+    background: var(--color-paper-deep);
+  }
+
+  /* ── Frosted glass: only over the photograph, or as nav / palette ── */
+  .glass {
+    background: rgb(248 245 240 / 0.82);
+    -webkit-backdrop-filter: blur(18px) saturate(1.3);
+    backdrop-filter: blur(18px) saturate(1.3);
+    border: 1px solid rgb(255 255 255 / 0.55);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.75),
+      0 1px 2px rgb(42 37 40 / 0.08),
+      0 16px 40px -16px rgb(42 37 40 / 0.35);
+  }
+
+  /* The nav bars are glass too, but sit flat: a hairline, no drop shadow */
+  .glass-bar {
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.75),
+      0 0 0 1px rgb(42 37 40 / 0.08);
+  }
+
+  /* Menus and the palette sit over busy content, so their glass is denser */
+  .glass-strong {
+    background: rgb(248 245 240 / 0.94);
+  }
+
+  /* ── Buttons, chips, links ── */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 20px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-weight: 500;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    white-space: nowrap;
+    transition:
+      background-color 180ms var(--ease),
+      border-color 180ms var(--ease),
+      color 180ms var(--ease),
+      transform 180ms var(--ease),
+      box-shadow 180ms var(--ease);
+  }
+  .btn-primary {
+    background: var(--color-wine);
+    color: var(--color-card);
+  }
+  .btn-primary:hover {
+    background: var(--color-wine-deep);
+  }
+  .btn-quiet {
+    background: var(--color-card);
+    border-color: var(--color-line);
+    color: var(--color-ink);
+  }
+  .btn-quiet:hover {
+    border-color: var(--color-wine);
+    color: var(--color-wine);
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 36px;
+    padding: 0 14px;
+    border-radius: 999px;
+    border: 1px solid var(--color-line);
+    background: var(--color-card);
+    color: var(--color-ink);
+    font-weight: 500;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    white-space: nowrap;
+    transition:
+      background-color 160ms var(--ease),
+      border-color 160ms var(--ease),
+      color 160ms var(--ease);
+  }
+  .chip:hover {
+    border-color: var(--color-wine);
+    color: var(--color-wine);
+  }
+  .chip[aria-pressed="true"],
+  .chip[aria-selected="true"],
+  .chip:has(input:checked) {
+    background: var(--color-wine);
+    border-color: var(--color-wine);
+    color: var(--color-card);
+  }
+
+  .link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding-block: 6px;
+    color: var(--color-wine);
+    font-weight: 500;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 3px;
+    transition: text-decoration-color 160ms var(--ease);
+  }
+  .link:hover {
+    text-decoration-color: currentColor;
+  }
+
+  /* Numbered marker that matches the numbered map pins */
+  .num {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    background: var(--color-wine);
+    color: var(--color-card);
+    font-weight: 600;
+    font-size: 0.75rem;
+    line-height: 1;
+  }
+
+  /* A value hidden for privacy: a dotted bar where the value would be */
+  .hidden-value {
+    display: inline-block;
+    width: 4.5em;
+    height: 0.7em;
+    border-radius: 999px;
+    vertical-align: baseline;
+    background: radial-gradient(
+        circle,
+        var(--color-ink-soft) 1.5px,
+        transparent 2px
+      )
+      0 50% / 0.6em 100% repeat-x;
+    opacity: 0.7;
+  }
+
+  /* A row in a list: separated by a hairline, not a box */
+  .row {
+    border-bottom: 1px solid var(--color-line);
+  }
+  .row:last-child {
+    border-bottom: 0;
+  }
+
+  /* ── Hero call to action: the hover shows what the click gets you ── */
+  .cta-labels {
+    display: grid;
+  }
+  .cta-labels > span {
+    grid-area: 1 / 1;
+    text-align: center;
+    transition:
+      opacity 180ms var(--ease),
+      transform 180ms var(--ease);
+  }
+  .cta-labels > .cta-win {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  .cta:hover,
+  .cta:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px -10px rgb(82 24 39 / 0.7);
+  }
+  .cta:hover .cta-do,
+  .cta:focus-visible .cta-do {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  .cta:hover .cta-win,
+  .cta:focus-visible .cta-win {
+    opacity: 1;
+    transform: none;
+  }
+  .cta:hover .cta-arrow,
+  .cta:focus-visible .cta-arrow {
+    animation: nudge 1s var(--ease) infinite;
+  }
+}
+
+@keyframes nudge {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+}
+
+@media (pointer: coarse) {
+  .chip {
+    min-height: 44px;
+  }
+}
+
+/* Room for the phone tab bar */
+@media (max-width: 767px) {
+  body {
+    padding-bottom: calc(68px + env(safe-area-inset-bottom));
+  }
+}
+
+/* ── Leaflet ── */
+/* doubled selector: leaflet.css loads after this file */
+.leaflet-container.leaflet-container {
+  font-family: var(--font-sans);
+  background: var(--color-paper-deep);
+  z-index: 0;
+}
+/* Calm the map tiles so the pins lead */
+.paris-tiles {
+  filter: saturate(0.5) sepia(0.14) brightness(1.03);
+}
+.leaflet-container .leaflet-popup-content-wrapper {
+  border-radius: 16px;
+  border: 1px solid var(--color-line);
+  background: var(--color-card);
+  color: var(--color-ink);
+  box-shadow: 0 16px 40px -18px rgb(42 37 40 / 0.45);
+  padding: 0;
+  overflow: hidden;
+}
+.leaflet-container .leaflet-popup-content {
+  margin: 0;
+  width: 248px !important;
+  font: inherit;
+}
+.leaflet-container .leaflet-popup-content p {
+  margin: 0;
+}
+.leaflet-container .leaflet-popup-tip {
+  box-shadow: none;
+  background: var(--color-card);
+}
+.leaflet-container a.link {
+  color: var(--color-wine);
+}
+.leaflet-container a.leaflet-popup-close-button {
+  top: 6px;
+  right: 6px;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: rgb(255 253 250 / 0.9);
+  color: var(--color-ink);
+  font: 500 18px/28px var(--font-sans);
+}
+.leaflet-bar a,
+.leaflet-bar a:hover {
+  color: var(--color-ink);
+}
+.leaflet-container .leaflet-control-attribution {
+  background: rgb(255 253 250 / 0.85);
+  color: var(--color-ink-soft);
+  font-size: 11px;
+}
+.leaflet-container .leaflet-control-attribution a {
+  color: var(--color-ink);
+}
+
+.paris-pin {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: var(--color-wine);
+  border: 2px solid var(--color-card);
+  box-shadow: 0 5px 12px -4px rgb(42 37 40 / 0.6);
+  color: var(--color-card);
+  font-weight: 600;
+}
+.paris-pin span {
+  transform: rotate(45deg);
+  font-size: 13px;
+  line-height: 1;
+}
+.paris-pin.is-visited {
+  background: var(--color-roof);
+}
+.paris-pin.is-fav {
+  background: var(--color-brass);
+}
+
+.thin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

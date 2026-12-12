@@ -1,0 +1,24 @@
+# Keep working files out of the Vercel upload. Nothing here is deleted locally.
+# (When this file exists the Vercel CLI no longer reads .gitignore, so the
+# usual entries are repeated.)
+node_modules
+.next
+.vercel
+.env*
+*.tsbuildinfo
+.DS_Store
+
+# Loose screenshots in the project root (images under public/ still deploy)
+/*.png
+
+# Agent and tooling leftovers
+.claude
+.playwright-mcp
+BRIEF.md
+DESIGN.md
+README.md
+
+# Private originals: never deployed
+_private
+# Fetch scripts are not needed by the build (only scripts/*.json is imported)
+scripts/*.mjs

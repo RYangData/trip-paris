@@ -1,0 +1,767 @@
+[
+  {
+    "id": "maisonkayserruedelar1",
+    "name": "Maison Kayser (Rue de l'Arbre Sec)",
+    "category": "bakery",
+    "arr": "1st",
+    "lat": 48.86359,
+    "lng": 2.33428,
+    "blurb": "A reliably excellent artisan boulangerie steps from the Louvre, where the buttery baguettes and viennoiseries make for a perfect grab-and-go Parisian morning."
+  },
+  {
+    "id": "cafekitsunepalaisroy1",
+    "name": "Cafe Kitsune (Palais Royal)",
+    "category": "cafe",
+    "arr": "1st",
+    "lat": 48.86398,
+    "lng": 2.33581,
+    "blurb": "Tucked into the elegant arcades of the Palais Royal gardens, this tiny cafe serves beautiful coffee in one of the most serene courtyards in Paris."
+  },
+  {
+    "id": "legrandvefour1",
+    "name": "Le Grand Vefour",
+    "category": "food",
+    "arr": "1st",
+    "lat": 48.86616,
+    "lng": 2.33792,
+    "blurb": "A gilded, centuries-old dining room in the Palais Royal that has hosted Parisian icons, offering a truly special splurge meal beneath painted ceilings."
+  },
+  {
+    "id": "edehillerin1",
+    "name": "E. Dehillerin",
+    "category": "shop",
+    "arr": "1st",
+    "lat": 48.86381,
+    "lng": 2.34281,
+    "blurb": "The legendary since-1820 cookware shop near Les Halles, crammed floor to ceiling with copper pots and knives that professional chefs cross the world to buy."
+  },
+  {
+    "id": "squareduvertgalant1",
+    "name": "Square du Vert-Galant",
+    "category": "romantic",
+    "arr": "1st",
+    "lat": 48.85741,
+    "lng": 2.34033,
+    "blurb": "A quiet leafy park at the very tip of the Ile de la Cite, where you can sit at the water's edge and watch the Seine slip by on both sides."
+  },
+  {
+    "id": "boulangerieauxpetite2",
+    "name": "Boulangerie Aux Petites Mains (Sébastien Mauvieux)",
+    "category": "bakery",
+    "arr": "2nd",
+    "lat": 48.8686,
+    "lng": 2.3452,
+    "blurb": "A beloved neighborhood boulangerie near the Grands Boulevards where you can share a warm, crackly baguette and a buttery croissant fresh from the oven."
+  },
+  {
+    "id": "tlescopecaf2",
+    "name": "Télescope Café",
+    "category": "cafe",
+    "arr": "2nd",
+    "lat": 48.86615,
+    "lng": 2.33636,
+    "blurb": "A tiny, pioneering specialty coffee bar on rue Villedo where a couple can linger over expertly pulled espresso and a slice of cake on a quiet morning."
+  },
+  {
+    "id": "frenchie2",
+    "name": "Frenchie",
+    "category": "food",
+    "arr": "2nd",
+    "lat": 48.86763,
+    "lng": 2.34759,
+    "blurb": "Grégory Marchand's intimate bistro tucked down rue du Nil serves inventive, market-driven tasting menus that make for an unforgettable date-night splurge."
+  },
+  {
+    "id": "galerievivienne2",
+    "name": "Galerie Vivienne",
+    "category": "romantic",
+    "arr": "2nd",
+    "lat": 48.86673,
+    "lng": 2.33976,
+    "blurb": "Wander this 1823 covered passage with its mosaic floors and glass roof, a hidden, softly lit corner made for slow, hand-in-hand exploring."
+  },
+  {
+    "id": "popelini3",
+    "name": "Popelini",
+    "category": "bakery",
+    "arr": "3rd",
+    "lat": 48.86243,
+    "lng": 2.36384,
+    "blurb": "This beloved little Marais pastry shop is devoted entirely to choux, offering jewel-like cream puffs in flavors that change with the seasons, perfect to share warm on a stroll."
+  },
+  {
+    "id": "cafcharlot3",
+    "name": "Café Charlot",
+    "category": "cafe",
+    "arr": "3rd",
+    "lat": 48.86302,
+    "lng": 2.36258,
+    "blurb": "A buzzy corner brasserie on rue de Bretagne where you can linger over café crème and croissants while watching the Haut Marais wake up."
+  },
+  {
+    "id": "breizhcaf3",
+    "name": "Breizh Café",
+    "category": "food",
+    "arr": "3rd",
+    "lat": 48.86063,
+    "lng": 2.36182,
+    "blurb": "Beloved for its buckwheat galettes and Breton cider, this cozy crêperie is an intimate spot to feast on some of the best galettes in Paris."
+  },
+  {
+    "id": "marchdesenfantsrouge3",
+    "name": "Marché des Enfants Rouges",
+    "category": "shop",
+    "arr": "3rd",
+    "lat": 48.8628,
+    "lng": 2.36197,
+    "blurb": "The oldest covered market in Paris is a joyful maze of flower stalls and world-cuisine counters, ideal for grazing hand-in-hand over lunch."
+  },
+  {
+    "id": "squaredutempleeliewi3",
+    "name": "Square du Temple - Elie Wiesel",
+    "category": "romantic",
+    "arr": "3rd",
+    "lat": 48.86452,
+    "lng": 2.36071,
+    "blurb": "A leafy, romantic garden with a little waterfall and winding paths, this tranquil square is a dreamy pocket to slow down and sit close together."
+  },
+  {
+    "id": "missmanon4",
+    "name": "Miss Manon",
+    "category": "bakery",
+    "arr": "4th",
+    "lat": 48.85459,
+    "lng": 2.36253,
+    "blurb": "A cheerful Rue Saint-Antoine boulangerie beloved for buttery croissants, crisp baguettes and glossy pastries, ideal for grabbing a warm treat on a slow Marais morning."
+  },
+  {
+    "id": "cafesaintregis4",
+    "name": "Cafe Saint-Regis",
+    "category": "cafe",
+    "arr": "4th",
+    "lat": 48.85293,
+    "lng": 2.35369,
+    "blurb": "An iconic, buzzy corner cafe on the Ile Saint-Louis where you can linger over cafe cremes and people-watch beside the Seine together."
+  },
+  {
+    "id": "chezjulien4",
+    "name": "Chez Julien",
+    "category": "food",
+    "arr": "4th",
+    "lat": 48.85475,
+    "lng": 2.35514,
+    "blurb": "Set on a picture-perfect cobbled corner near the Seine, this romantic bistro serves classic French plates beneath a gorgeous Belle Epoque facade lit softly at night."
+  },
+  {
+    "id": "squarebarye4",
+    "name": "Square Barye",
+    "category": "romantic",
+    "arr": "4th",
+    "lat": 48.84992,
+    "lng": 2.35979,
+    "blurb": "At the leafy eastern tip of the Ile Saint-Louis, this quiet riverside garden offers shaded benches and sweeping Seine views made for a sunset embrace."
+  },
+  {
+    "id": "cafdelanouvellemairi5",
+    "name": "Café de la Nouvelle Mairie",
+    "category": "cafe",
+    "arr": "5th",
+    "lat": 48.84546,
+    "lng": 2.34479,
+    "blurb": "Tucked on a quiet square near the Panthéon, this cozy wine-and-coffee café is perfect for lingering over an espresso and a glass of natural wine side by side."
+  },
+  {
+    "id": "latourdargent5",
+    "name": "La Tour d'Argent",
+    "category": "food",
+    "arr": "5th",
+    "lat": 48.84983,
+    "lng": 2.35491,
+    "blurb": "For a splurge, this legendary Seine-side dining room serves its famous pressed duck with sweeping views of Notre-Dame across the river."
+  },
+  {
+    "id": "jardindesplantes5",
+    "name": "Jardin des Plantes",
+    "category": "romantic",
+    "arr": "5th",
+    "lat": 48.84224,
+    "lng": 2.35664,
+    "blurb": "Wander the rose-lined alleys and hidden benches of this botanical garden, a serene green retreat made for slow, hand-in-hand afternoons."
+  },
+  {
+    "id": "pierrehermbonaparte6",
+    "name": "Pierre Hermé Bonaparte",
+    "category": "bakery",
+    "arr": "6th",
+    "lat": 48.85153,
+    "lng": 2.33278,
+    "blurb": "Share a box of the legendary Ispahan macaron here, where rose, lychee, and raspberry make one of the most romantic pastries in all of Paris."
+  },
+  {
+    "id": "lamditerrane6",
+    "name": "La Méditerranée",
+    "category": "food",
+    "arr": "6th",
+    "lat": 48.85014,
+    "lng": 2.33856,
+    "blurb": "Dine on beautifully plated seafood in a jewel-box room by the Odéon theatre, with murals and a dreamy blue-and-white palette made for two."
+  },
+  {
+    "id": "marchsaintgermainrue6",
+    "name": "Marché Saint-Germain / Rue de Rennes",
+    "category": "shop",
+    "arr": "6th",
+    "lat": 48.8524,
+    "lng": 2.3345,
+    "blurb": "Wander the boutique-lined streets around Saint-Germain-des-Prés, from covered market stalls to designer windows, perfect for an unhurried afternoon of browsing together."
+  },
+  {
+    "id": "boulangeriebesnier7",
+    "name": "Boulangerie Besnier",
+    "category": "bakery",
+    "arr": "7th",
+    "lat": 48.86,
+    "lng": 2.3178,
+    "blurb": "Follow the locals to this award-winning boulangerie on rue de Bourgogne for a warm, crackly baguette and buttery viennoiseries perfect for a slow morning walk together."
+  },
+  {
+    "id": "cafcentral7",
+    "name": "Café Central",
+    "category": "cafe",
+    "arr": "7th",
+    "lat": 48.85647,
+    "lng": 2.30645,
+    "blurb": "Tucked along rue Cler, this cozy corner café pairs excellent espresso with sunlit sidewalk tables perfect for lingering hand-in-hand."
+  },
+  {
+    "id": "davidtoutain7",
+    "name": "David Toutain",
+    "category": "food",
+    "arr": "7th",
+    "lat": 48.86025,
+    "lng": 2.30971,
+    "blurb": "A two-Michelin-star tasting-menu adventure where inventive vegetable-forward courses arrive like little surprises, ideal for a celebratory night out together."
+  },
+  {
+    "id": "ruecler7",
+    "name": "Rue Cler",
+    "category": "shop",
+    "arr": "7th",
+    "lat": 48.85658,
+    "lng": 2.30651,
+    "blurb": "Stroll this charming pedestrian market street arm-in-arm, gathering cheese, flowers, and fruit from vendors who have served the quartier for generations."
+  },
+  {
+    "id": "champdemars7",
+    "name": "Champ de Mars",
+    "category": "romantic",
+    "arr": "7th",
+    "lat": 48.85712,
+    "lng": 2.29175,
+    "blurb": "Spread a blanket on these sweeping lawns at dusk and watch the Eiffel Tower sparkle on the hour, a quintessential Parisian moment for two."
+  },
+  {
+    "id": "ladureechampselysees8",
+    "name": "Laduree Champs-Elysees",
+    "category": "bakery",
+    "arr": "8th",
+    "lat": 48.87082,
+    "lng": 2.30317,
+    "blurb": "The gilded flagship of the macaron house, where pastel-hued macarons and buttery viennoiseries fill glass cases, perfect for a decadent morning treat to share on the Champs."
+  },
+  {
+    "id": "cafejacquemartandre8",
+    "name": "Cafe Jacquemart-Andre",
+    "category": "cafe",
+    "arr": "8th",
+    "lat": 48.8755,
+    "lng": 2.31039,
+    "blurb": "Set inside a sumptuous 19th-century mansion, this salon de the with painted ceilings and marble tables is a hushed, elegant spot to linger over tea and a slice of cake."
+  },
+  {
+    "id": "leboeufsurletoit8",
+    "name": "Le Boeuf sur le Toit",
+    "category": "food",
+    "arr": "8th",
+    "lat": 48.8714,
+    "lng": 2.31044,
+    "blurb": "A glittering Art Deco brasserie steeped in 1920s jazz-age glamour, ideal for splitting a seafood platter and steak frites beneath the mirrors and brass."
+  },
+  {
+    "id": "avenuemontaigne8",
+    "name": "Avenue Montaigne",
+    "category": "shop",
+    "arr": "8th",
+    "lat": 48.86549,
+    "lng": 2.30337,
+    "blurb": "The city's most glamorous fashion avenue, where you can stroll arm in arm past the flagship windows of Dior, Chanel, and Louis Vuitton toward the Seine."
+  },
+  {
+    "id": "parcmonceau8",
+    "name": "Parc Monceau",
+    "category": "romantic",
+    "arr": "8th",
+    "lat": 48.87701,
+    "lng": 2.31141,
+    "blurb": "A dreamy English-style garden with a Corinthian colonnade curving around a little pond, made for a slow hand-in-hand wander and a bench beneath the plane trees."
+  },
+  {
+    "id": "bomie9",
+    "name": "Bo&Mie",
+    "category": "bakery",
+    "arr": "9th",
+    "lat": 48.85246,
+    "lng": 2.34394,
+    "blurb": "Share a flaky pistachio croissant or their famous cookie at this beloved boulangerie near the Grands Boulevards, buzzing with locals every morning."
+  },
+  {
+    "id": "kbcafshop9",
+    "name": "KB CaféShop",
+    "category": "cafe",
+    "arr": "9th",
+    "lat": 48.8823,
+    "lng": 2.3396,
+    "blurb": "Sip carefully roasted specialty coffee on the sunny terrace of this South Pigalle pioneer, a cozy spot to linger together over flat whites and pastries."
+  },
+  {
+    "id": "galerieslafayettehau9",
+    "name": "Galeries Lafayette Haussmann",
+    "category": "shop",
+    "arr": "9th",
+    "lat": 48.87365,
+    "lng": 2.33213,
+    "blurb": "Wander beneath the breathtaking stained-glass dome of this grand department store, then head to the rooftop for a free panoramic view over the rooftops of Paris."
+  },
+  {
+    "id": "squaredanvers9",
+    "name": "Square d'Anvers",
+    "category": "romantic",
+    "arr": "9th",
+    "lat": 48.88217,
+    "lng": 2.34437,
+    "blurb": "Steal a quiet moment on a shaded bench in this leafy garden square, with the white domes of Sacré-Coeur peeking above the treetops just beyond."
+  },
+  {
+    "id": "chezcasimir10",
+    "name": "Chez Casimir",
+    "category": "food",
+    "arr": "10th",
+    "lat": 48.87937,
+    "lng": 2.35258,
+    "blurb": "Thierry Breton's cozy bistro near Gare du Nord serves generous market-driven French cooking, and its legendary weekend brunch buffet is made for lingering side by side."
+  },
+  {
+    "id": "utopie11",
+    "name": "Utopie",
+    "category": "bakery",
+    "arr": "11th",
+    "lat": 48.86534,
+    "lng": 2.36874,
+    "blurb": "This sleek boulangerie won the Grand Prix de la Baguette and its charcoal-dark sourdough and croissants are worth the small line together on a slow morning."
+  },
+  {
+    "id": "cafoberkampf11",
+    "name": "Café Oberkampf",
+    "category": "cafe",
+    "arr": "11th",
+    "lat": 48.86633,
+    "lng": 2.38075,
+    "blurb": "A sunny neighborhood coffee spot beloved for its shakshuka and flat whites, perfect for a lazy brunch tucked into a corner table for two."
+  },
+  {
+    "id": "marchbastille11",
+    "name": "Marché Bastille",
+    "category": "shop",
+    "arr": "11th",
+    "lat": 48.85484,
+    "lng": 2.36989,
+    "blurb": "Wander this lively open-air market along Boulevard Richard-Lenoir hand in hand, gathering cheeses, flowers, and produce before a glass of wine at a corner bar."
+  },
+  {
+    "id": "squaremauricegardett11",
+    "name": "Square Maurice Gardette",
+    "category": "romantic",
+    "arr": "11th",
+    "lat": 48.86173,
+    "lng": 2.37903,
+    "blurb": "A leafy, gently hidden square with a bandstand and shaded benches, ideal for a quiet afternoon kiss away from the busier boulevards."
+  },
+  {
+    "id": "blsucr12",
+    "name": "Blé Sucré",
+    "category": "bakery",
+    "arr": "12th",
+    "lat": 48.85056,
+    "lng": 2.37673,
+    "blurb": "This beloved boulangerie near Square Trousseau turns out a legendary glazed madeleine and croissants that regularly top Paris rankings, perfect for a shared morning treat."
+  },
+  {
+    "id": "cafdesanges12",
+    "name": "Café des Anges",
+    "category": "cafe",
+    "arr": "12th",
+    "lat": 48.85544,
+    "lng": 2.37445,
+    "blurb": "A sunny corner terrace on Avenue Ledru-Rollin where you can linger over coffee and people-watch, an easygoing spot for an unhurried afternoon together."
+  },
+  {
+    "id": "labicheaubois12",
+    "name": "À la Biche au Bois",
+    "category": "food",
+    "arr": "12th",
+    "lat": 48.84801,
+    "lng": 2.37108,
+    "blurb": "A warm, old-school bistro near Gare de Lyon famous for its game in season and generous coq au vin, ideal for a cozy candlelit dinner for two."
+  },
+  {
+    "id": "marchdaligre12",
+    "name": "Marché d'Aligre",
+    "category": "shop",
+    "arr": "12th",
+    "lat": 48.84887,
+    "lng": 2.37805,
+    "blurb": "A lively covered-and-open-air market where you can wander hand in hand past cheese, flowers, and vintage finds before picnicking on your haul."
+  },
+  {
+    "id": "couleverterendumont12",
+    "name": "Coulée verte René-Dumont",
+    "category": "romantic",
+    "arr": "12th",
+    "lat": 48.84117,
+    "lng": 2.41282,
+    "blurb": "Stroll this elevated garden promenade atop an old railway viaduct, a leafy ribbon of roses and arches offering quiet, dreamy views above the bustle of the city."
+  },
+  {
+    "id": "laurentduchne13",
+    "name": "Laurent Duchêne",
+    "category": "bakery",
+    "arr": "13th",
+    "lat": 48.82787,
+    "lng": 2.34537,
+    "blurb": "This meilleur ouvrier de France pâtissier crafts flaky croissants and jewel-like pastries you can share on a slow morning stroll near Place d'Italie."
+  },
+  {
+    "id": "latropicale13",
+    "name": "La Tropicale",
+    "category": "cafe",
+    "arr": "13th",
+    "lat": 48.83154,
+    "lng": 2.35714,
+    "blurb": "A sunny artisan ice-cream and coffee spot where you two can linger over inventive scoops and a warm espresso just off Rue de la Butte-aux-Cailles."
+  },
+  {
+    "id": "chezgladines13",
+    "name": "Chez Gladines",
+    "category": "food",
+    "arr": "13th",
+    "lat": 48.82881,
+    "lng": 2.35064,
+    "blurb": "A boisterous Basque bistro in the Butte-aux-Cailles serving giant salads and hearty southwestern plates that are made for cozy, elbow-to-elbow sharing."
+  },
+  {
+    "id": "ruedelabutteauxcaill13",
+    "name": "Rue de la Butte-aux-Cailles",
+    "category": "shop",
+    "arr": "13th",
+    "lat": 48.82757,
+    "lng": 2.34888,
+    "blurb": "This cobbled, village-like street is lined with quirky boutiques, wine bars and street art, perfect for a wandering afternoon of hand-in-hand browsing."
+  },
+  {
+    "id": "parcdechoisy13",
+    "name": "Parc de Choisy",
+    "category": "romantic",
+    "arr": "13th",
+    "lat": 48.82814,
+    "lng": 2.36009,
+    "blurb": "A leafy, tucked-away garden with rose beds and shaded benches where a couple can escape the bustle and share a quiet, unhurried moment together."
+  },
+  {
+    "id": "maisonlandemainerued14",
+    "name": "Maison Landemaine (Rue de la Tombe-Issoire)",
+    "category": "bakery",
+    "arr": "14th",
+    "lat": 48.85596,
+    "lng": 2.36876,
+    "blurb": "Slip in for a golden, crackly baguette and a buttery croissant from one of Paris's most celebrated artisan bakeries, perfect shared warm on a bench nearby."
+  },
+  {
+    "id": "hexagonecaf14",
+    "name": "Hexagone Café",
+    "category": "cafe",
+    "arr": "14th",
+    "lat": 48.83535,
+    "lng": 2.32014,
+    "blurb": "Cozy up over expertly pulled specialty coffee and homemade cakes at this beloved neighborhood roaster near Pernety, a laid-back spot to linger and watch the 14th stroll by."
+  },
+  {
+    "id": "lacoupole14",
+    "name": "La Coupole",
+    "category": "food",
+    "arr": "14th",
+    "lat": 48.84228,
+    "lng": 2.32809,
+    "blurb": "Dine beneath soaring Art Deco columns at this legendary 1927 brasserie, where oysters and the famous lamb curry make for a gloriously romantic slice of old Montparnasse."
+  },
+  {
+    "id": "ruedaguerre14",
+    "name": "Rue Daguerre",
+    "category": "shop",
+    "arr": "14th",
+    "lat": 48.83368,
+    "lng": 2.33034,
+    "blurb": "Wander this charming pedestrian market street arm in arm, sampling cheese, olives, and flowers from the friendly stalls that make it a true Parisian village."
+  },
+  {
+    "id": "parcmontsouris14",
+    "name": "Parc Montsouris",
+    "category": "romantic",
+    "arr": "14th",
+    "lat": 48.82278,
+    "lng": 2.33488,
+    "blurb": "Find a quiet spot by the lake in this rolling English-style park, where weeping willows and birdsong make it one of the city's dreamiest places to steal a kiss."
+  },
+  {
+    "id": "maisonpichard15",
+    "name": "Maison Pichard",
+    "category": "bakery",
+    "arr": "15th",
+    "lat": 48.8423,
+    "lng": 2.3057,
+    "blurb": "This award-winning rue Cambronne boulangerie draws morning queues for its crackly-crusted baguettes and generously filled eclairs, worth lingering over together."
+  },
+  {
+    "id": "noeud15",
+    "name": "Noeud",
+    "category": "cafe",
+    "arr": "15th",
+    "lat": 48.84753,
+    "lng": 2.29311,
+    "blurb": "A welcoming rue Violet specialty coffee shop, Noeud pours meticulous flat whites and pour-overs in a bright, calm space perfect for a slow morning together."
+  },
+  {
+    "id": "lebeurrenoisette15",
+    "name": "Le Beurre Noisette",
+    "category": "food",
+    "arr": "15th",
+    "lat": 48.83563,
+    "lng": 2.28485,
+    "blurb": "This warm neighborhood bistro on rue Vasco de Gama serves inventive, market-driven French cooking that locals happily book weeks ahead for."
+  },
+  {
+    "id": "rueducommerce15",
+    "name": "Rue du Commerce",
+    "category": "shop",
+    "arr": "15th",
+    "lat": 48.84538,
+    "lng": 2.29447,
+    "blurb": "This lively pedestrian-friendly shopping street brims with boutiques, cheesemongers, and cafes, making it the perfect strip for an afternoon of unhurried browsing arm in arm."
+  },
+  {
+    "id": "parcgeorgesbrassens15",
+    "name": "Parc Georges-Brassens",
+    "category": "romantic",
+    "arr": "15th",
+    "lat": 48.82912,
+    "lng": 2.29567,
+    "blurb": "With its vineyard, rose-scented paths, and quiet hilltop views, this former abattoir turned romantic garden is a hidden refuge made for wandering hand in hand."
+  },
+  {
+    "id": "patisseriebechu16",
+    "name": "Patisserie Bechu",
+    "category": "bakery",
+    "arr": "16th",
+    "lat": 48.8697,
+    "lng": 2.2841,
+    "blurb": "A beloved old-fashioned patisserie-boulangerie on Avenue Victor Hugo, turning out golden croissants and delicate pastries worth savoring together on a slow morning stroll."
+  },
+  {
+    "id": "lepetitretro16",
+    "name": "Le Petit Retro",
+    "category": "food",
+    "arr": "16th",
+    "lat": 48.86879,
+    "lng": 2.28485,
+    "blurb": "A charming Belle Epoque bistro with hand-painted tiles, serving classic French comfort dishes in an intimate, candle-lit room perfect for a cozy dinner for two."
+  },
+  {
+    "id": "ruedepassy16",
+    "name": "Rue de Passy",
+    "category": "shop",
+    "arr": "16th",
+    "lat": 48.85835,
+    "lng": 2.28341,
+    "blurb": "This elegant, tree-lined shopping street brims with chic boutiques and cafes, ideal for wandering arm-in-arm and ducking into shops on a leisurely afternoon."
+  },
+  {
+    "id": "jardinsdutrocadero16",
+    "name": "Jardins du Trocadero",
+    "category": "romantic",
+    "arr": "16th",
+    "lat": 48.86135,
+    "lng": 2.28936,
+    "blurb": "With fountains cascading toward the Seine and the Eiffel Tower glittering just beyond, these gardens offer the city's most swoon-worthy spot to steal a sunset kiss."
+  },
+  {
+    "id": "lecyrano17",
+    "name": "Le Cyrano",
+    "category": "cafe",
+    "arr": "17th",
+    "lat": 48.88372,
+    "lng": 2.32659,
+    "blurb": "A gloriously preserved 1920s Art Deco cafe near Place de Clichy, perfect for lingering over an espresso beneath its vintage tiles and warm golden light."
+  },
+  {
+    "id": "fredericsimonin17",
+    "name": "Frederic Simonin",
+    "category": "food",
+    "arr": "17th",
+    "lat": 48.87995,
+    "lng": 2.2942,
+    "blurb": "A refined Michelin-starred dining room off Avenue des Ternes where precise, elegant French cuisine makes for an unhurried, celebratory evening for two."
+  },
+  {
+    "id": "ruedelevis17",
+    "name": "Rue de Levis",
+    "category": "shop",
+    "arr": "17th",
+    "lat": 48.88384,
+    "lng": 2.31358,
+    "blurb": "A lively pedestrian market street lined with cheesemongers, greengrocers, and pastry stalls, ideal for gathering a picnic hand-in-hand before the park."
+  },
+  {
+    "id": "squaredesbatignolles17",
+    "name": "Square des Batignolles",
+    "category": "romantic",
+    "arr": "17th",
+    "lat": 48.88755,
+    "lng": 2.31623,
+    "blurb": "A dreamy English-style garden with a winding pond, weeping willows, and quiet benches where couples can steal a peaceful, sun-dappled afternoon."
+  },
+  {
+    "id": "legrenierpainabbesse18",
+    "name": "Le Grenier à Pain Abbesses",
+    "category": "bakery",
+    "arr": "18th",
+    "lat": 48.88528,
+    "lng": 2.33672,
+    "blurb": "A former Grand Prix de la Baguette winner where you can share a warm, golden baguette and buttery croissant just steps below Montmartre's cobbled streets."
+  },
+  {
+    "id": "cafdesdeuxmoulins18",
+    "name": "Café des Deux Moulins",
+    "category": "cafe",
+    "arr": "18th",
+    "lat": 48.88492,
+    "lng": 2.33365,
+    "blurb": "Sip a café crème at Amélie's beloved corner bistro, a cheerful and slightly nostalgic spot perfect for lingering over people-watching together."
+  },
+  {
+    "id": "lecoqrico18",
+    "name": "Le Coq Rico",
+    "category": "food",
+    "arr": "18th",
+    "lat": 48.88722,
+    "lng": 2.33719,
+    "blurb": "Antoine Westermann's poultry temple serves gloriously roasted free-range birds meant to be carved and shared over a slow, celebratory dinner for two."
+  },
+  {
+    "id": "ruedesabbesses18",
+    "name": "Rue des Abbesses",
+    "category": "shop",
+    "arr": "18th",
+    "lat": 48.88454,
+    "lng": 2.33806,
+    "blurb": "Wander this lively market street hand in hand, browsing florists, cheese shops, and little boutiques before pausing for a glass of wine on a terrace."
+  },
+  {
+    "id": "squarelouisemichelbe18",
+    "name": "Square Louise Michel (below Sacré-Cœur)",
+    "category": "romantic",
+    "arr": "18th",
+    "lat": 48.88538,
+    "lng": 2.34354,
+    "blurb": "Climb the terraced garden steps at dusk to watch all of Paris glow beneath the white domes of Sacré-Cœur, an unforgettable spot for a shared sunset."
+  },
+  {
+    "id": "boulangeriemilligram19",
+    "name": "Boulangerie Milligramme",
+    "category": "bakery",
+    "arr": "19th",
+    "lat": 48.8779,
+    "lng": 2.38527,
+    "blurb": "A beloved artisan bakery on Rue du Plateau near Buttes-Chaumont, perfect for grabbing a warm baguette and a flaky pastry to share on a morning stroll."
+  },
+  {
+    "id": "lepavillondescanaux19",
+    "name": "Le Pavillon des Canaux",
+    "category": "cafe",
+    "arr": "19th",
+    "lat": 48.8878,
+    "lng": 2.372,
+    "blurb": "A whimsical canal-side house turned cafe where you can sip coffee in a cozy bedroom or bathtub nook right beside the Bassin de la Villette."
+  },
+  {
+    "id": "quedubon19",
+    "name": "Quedubon",
+    "category": "food",
+    "arr": "19th",
+    "lat": 48.87811,
+    "lng": 2.38435,
+    "blurb": "A warm natural-wine bistro tucked near the Buttes-Chaumont serving fresh seasonal French cooking that feels like a home-cooked dinner for two."
+  },
+  {
+    "id": "marchsecrtan19",
+    "name": "Marché Secrétan",
+    "category": "shop",
+    "arr": "19th",
+    "lat": 48.88136,
+    "lng": 2.37388,
+    "blurb": "Wander the lively covered market's stalls of seasonal produce, cheeses, and flowers to gather everything for a perfect picnic in the nearby park."
+  },
+  {
+    "id": "legrenierpainmnilmon20",
+    "name": "Le Grenier à Pain Ménilmontant",
+    "category": "bakery",
+    "arr": "20th",
+    "lat": 48.8672,
+    "lng": 2.3872,
+    "blurb": "This beloved Ménilmontant boulangerie bakes golden, crackly baguettes and buttery croissants worth lingering over on a slow morning walk together."
+  },
+  {
+    "id": "auxfolies20",
+    "name": "Aux Folies",
+    "category": "cafe",
+    "arr": "20th",
+    "lat": 48.87226,
+    "lng": 2.37804,
+    "blurb": "A legendary, buzzing Belleville cafe on Rue de Belleville where you can share a coffee or an aperitif on the terrace and soak up the 20th's vibrant everyday life."
+  },
+  {
+    "id": "lebaratin20",
+    "name": "Le Baratin",
+    "category": "food",
+    "arr": "20th",
+    "lat": 48.87308,
+    "lng": 2.38286,
+    "blurb": "A legendary Belleville bistro where chef Raquel Carena cooks soulful market-driven plates that have quietly won over Paris's best chefs for decades."
+  },
+  {
+    "id": "ruedebagnolet20",
+    "name": "Rue de Bagnolet",
+    "category": "shop",
+    "arr": "20th",
+    "lat": 48.8601,
+    "lng": 2.40394,
+    "blurb": "Stroll this lively 20th artery lined with local shops, wine bars, and the artsy La Flèche d'Or, soaking up the quarter's easygoing creative energy."
+  },
+  {
+    "id": "parcdebelleville20",
+    "name": "Parc de Belleville",
+    "category": "romantic",
+    "arr": "20th",
+    "lat": 48.87155,
+    "lng": 2.38423,
+    "blurb": "Climb to this hillside park's terrace at dusk for one of Paris's most sweeping, uncrowded skyline views, perfect for a quiet embrace above the rooftops."
+  }
+]
